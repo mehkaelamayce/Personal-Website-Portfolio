@@ -1,0 +1,427 @@
+/*  Assignment 1: HTML & CSS 
+    Author: Mehkaela Mayce Dimaano
+    Date: October 26 2025
+    Description: Stylesheet for personal website (Home, Resume, Projects, Contact)
+*/
+
+
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Theme Palette */
+:root {
+  --primary: #a68a7e; /* main brand color */      
+  --primary-dark: #8d6e63;  /* darker accent for contrast */
+  --background: #ede9e3; /* page background */
+  --card-bg: #e0e0e0; /* neutral card background */       
+  --text-dark: #5d4037; /* main text color */
+  --text-light: #efebe9; /* light text for dark background */
+  --white: #ffffff;
+}
+
+/* image on landing page */
+.mehkaelapic {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 500px;
+  height: auto;   
+}
+
+/* centers the intro text and image on home page*/
+.intro {
+  text-align: center;
+}
+
+/*sets overall font, line spacing, text color and background */
+body {
+  font-family: "Tahoma", Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--text-dark);
+  background-color: var(--background);
+  display: flex; /* enable vertical layout with flexbox */
+  flex-direction: column;
+  min-height: 100vh; /* ensures full viewport height */
+}
+
+/* Make footer stay at the bottom when page content is short */
+html {
+  height: 100%;
+}
+
+main {
+  flex: 1; /* pushes footer down */
+}
+
+/* Header & Navigation */
+/* styles the website header and navigation for all pages */
+header {
+  background: var(--primary);
+  color: var(--white);
+  padding: 1.5rem 1rem; /* space around header content */
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15); /* soft drop shadow*/
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  font-family: "Century Gothic", serif;
+}
+
+/* navigation list layout */
+nav ul {
+  list-style: none; /* remove bullets */
+  display: flex; /* horizontal layout */
+  justify-content: center; /* central links horizontally */
+  flex-wrap: wrap; /* wrap on smaller screens */
+  gap: 2.5rem; /* spacing between nav links*/
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 300;
+  transition: color 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #5c3422; 
+  font-weight: bold; /* emphasizes active link */
+}
+
+/* Main Container */
+/* control overall width and alignment of main content*/
+.container {
+  max-width: 1000px; 
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+
+/* Section Blocks */
+/* reusable section style for resume, projects and contact */
+.resume-section {
+  background: var(--card-bg);
+  border-radius: 20px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid #a59f94; 
+}
+
+/* section headings (like education, skills */
+.resume-section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 2px solid var(--primary);
+  display: inline-block;
+  padding-bottom: 0.1rem;
+  color: var(--primary-dark);
+  font-family: "Century Gothic", serif;
+}
+
+.resume-section p {
+  color: var(--text-dark);
+}
+
+/* header for each job or education entry */
+.item-header {
+  background: var(--primary);
+  color: var(--white);
+  padding: 0.2rem;
+  border-radius: 20px 20px 0 0;
+}
+
+/* job/degree titles */
+.item-header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* meta info (location, dates) */
+.item-meta {
+  font-style: italic;
+  font-size: 0.85rem;
+  color: #6d4c41;
+  margin-bottom: 0.2rem;
+}
+
+.item-list {
+  list-style: disc outside;
+  padding-left: 1rem;
+  color: var(--text-dark);
+}
+
+.item-list li {
+  margin-bottom: 0.1rem;
+}
+
+/* separates resume entries with a dashed line */
+.resume-item {
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 0.5px dashed #a59f94;
+}
+
+
+/* Project Cards */
+/* grid layout for multiple project cards */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  margin-top: 2.5rem;
+}
+
+/* individual project card styling */
+.project-card {
+  background: var(--card-bg);
+  border-radius: 20px;
+  padding: 1.5rem;
+  padding-bottom: 3.5rem;
+  text-align: center;
+  box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 1s;
+  position: relative;
+}
+
+/* hover animation for project cards */
+.project-card:hover {
+  transform: translateY(-30px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* project images */
+.project-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover; /* ensures proportional cropping */
+  border-radius: 10px;
+  margin-bottom: 0.75rem;
+}
+
+/* project titles */
+.project-card h3 {
+  margin: 0.5rem 0;
+  color: var(--primary-dark);
+  font-family: "Georgia", serif;
+  font-style: oblique;
+}
+
+/* project description text */
+.project-card p {
+  font-size: 1rem;
+  color:#5d4037;
+  line-height: 1.6;
+}
+
+/* Hover Overlay */
+/* adds overlay animation on hover (visual effect) */
+.project-card::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--primary-dark);
+  color: var(--white);
+  font-weight: bold;
+  text-align: center;
+  padding: 0.6rem;
+  transition: transform 0.3s ease-in-out;
+  border-radius: 0 0 20px 20px;
+  transform: translateY(100%);
+}
+
+/* slide-up effect hovered */
+.project-card:hover::after {
+  transform: translateY(0);
+}
+
+/* Contact Form */
+/* contact form layout and spacing */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  margin-top: 1.2rem;
+}
+
+/* form labels */
+.contact-form label {
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  color: var(--primary-dark);
+}
+
+/* input and text area fields */
+.contact-form input,
+.contact-form textarea {
+  padding: 0.5rem;
+  border: 1px solid #cfc6b8;
+  border-radius: 10px;
+  font-size: 1rem;
+  width: 100%;
+  margin-bottom: 1rem;
+  background: var(--white);
+  transition: border 0.1s, box-shadow 0.1s;
+}
+
+/* focus effect when typing in form fields */
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 5px 0 6px rgba(139, 107, 74, 0.3);
+}
+
+/* placeholder text styling */
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  font-family: "Tahoma", Arial, sans-serif; /* match your form text */
+  font-size: 1rem;
+  color: #9c8f87;   /* subtle beige-gray */
+  font-style: normal; /* override browser italic */
+}
+
+/* submit button styling */
+.contact-form button {
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  padding: 0.9rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}
+
+/* button hover color change */
+.contact-form button:hover {
+  background: var(--primary-dark);
+}
+
+/* Footer */
+/* footer design for consistency for all pages */
+footer {
+  flex-shrink: 0;
+  margin-top: auto;
+  background: var(--primary-dark);
+  color: var(--white);
+  text-align: center;
+  padding: 1.2rem;
+  border-top: 4px solid var(--primary);
+  font-size: 0.7rem;
+}
+
+/* Responsive */
+/* ensures layout is centered and clean on big screen */
+@media (min-width: 1025px) {
+  .container {
+    max-width: 1200px; /* widen or narrow desktop layout */
+  }
+
+  header h1 {
+    font-size: 3rem; /* adjust to large screen title font size */
+  }
+
+  nav ul {
+    gap: 3rem; /* space between nav items */
+  }
+
+  .resume-section {
+    padding: 3rem; /* inner padding for content blocks */
+  }
+
+  .contact-form input,
+  .contact-form textarea,
+  .contact-form button {
+    font-size: 1rem; /* readable desktop form text */
+  }
+}
+
+/* adjusts layout for tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  header h1 {
+    font-size: 2.4rem; /* resize for header for tablets */
+  }
+
+  nav ul {
+    gap: 1.5rem; /* makes spacing tigther for mid screens */
+  }
+
+  .container {
+    max-width: 90%; /* better fit for tablets */
+    padding: 0 1.5rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr); /* makes 2 columns on tablets */
+    gap: 2rem; /* if project cards are too close/far */
+  }
+
+  .resume-section {
+    padding: 2rem; /* if sections feel tight */
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 0.95rem; /* small readable text */
+  }
+
+  footer {
+    font-size: 0.8rem; /* adjust footer font size */
+  }
+}
+
+/* adjusts layout for mobile screens */
+@media (max-width: 768px){
+  /* navigation becomes vertical */
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  /* smaller header text */
+  header h1 {
+    font-size: 2.2rem;
+  }
+
+  /* reduce container padding for smaller screens */
+  .container {
+    padding: 0 1rem;
+  }
+
+  /* stack project cards vertically */
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  /* allow project images to resize automatically */
+  .project-card img {
+    height: auto;
+  }
+
+  /* smaller form input text */
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 0.9rem;
+  }
+
+  /* adjust button padding for smaller screens */
+  .contact-form button {
+    padding: 0.8rem;
+  }
+
+  /* slightly larger footer text */
+  footer {
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,172 @@
+<!--
+    Assignment 1: HTML and CSS
+    Author: Mehkaela Mayce Dimaano
+    Date: October 26 2025
+    Description: Resume page showing my academic background, work experience and skills
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!--Meta Information-->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume of Mehkaela Mayce Dimaano">
+  <meta name="keywords" content="Computer Programming, Algonquin College, Resume, Pharmacy, Healthcare">
+  <meta name="author" content="Mehkaela Dimaano">
+
+  <!--Page Title-->
+  <title>Resume — Mehkaela Mayce Dimaano</title>
+
+  <!--External CSS Link-->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!--Header with navigation-->
+    <header>
+        <!--Title for website-->
+        <h1>Mehkaela Mayce Dimaano</h1>
+        <nav>
+            <ul>
+              <!--Navigation Links-->
+               <li><a href="index.html">Home</a></li>
+               <li>|</li>
+               <li><a class="active" href="resume.html">Resume</a></li>
+               <li>|</li>
+               <li><a href="projects.html">Projects</a></li>
+               <li>|</li>
+               <li><a href="contact.html">Contact</a></li>
+           </ul>
+        </nav>
+     </header>
+
+  <!--Main-->
+  <main id="main-content" class="container">
+    
+    <!-- Contact Info -->
+    <section class="resume-section" aria-labelledby="contact-heading">
+
+      <h2 id="contact-heading">Contact Information</h2>
+
+      <address>
+        <p><b>Mehkaela Mayce Dimaano</b></p>
+        <p>
+          <b>Email:</b>
+          <a href="mailto:dima0062@algonquinlive.com">dima0062@algonquinlive.com</a>
+        </p>
+        <p>
+          <b>LinkedIn:</b>
+          <a href="https://www.linkedin.com/in/mehkaela-mayce-kalalo-dimaano-06624721a/" target="_blank" rel="noopener">linkedin.com/in/mehkaela-mayce-kalalo-dimaano-06624721a/</a>
+        </p>
+        <p>
+          <b>GitHub:</b>
+          <a href="https://github.com/mehkaelamayce" target="_blank" rel="noopener">github.com/mehkaelamayce</a>
+        </p>
+      </address>
+    </section>
+
+    <!-- Summary / Objective -->
+    <section class="resume-section" aria-labelledby="summary-heading">
+
+      <h2 id="summary-heading">Summary</h2>
+      
+      <p>
+        A <b>Computer Programming</b> student at Algonquin College with a strong background in <b>healthcare and pharmacy operations.</b>
+        Experienced in leveraging analytical and problem-solving skills from both clinical and technical settings to deliver reliable, user-focused solutions.
+      </p>
+      <p>
+        Skilled in <b>Java</b>, <b>SQL</b>, and <b>web development</b>, with hands-on experience in <b>Kroll software</b>,
+        patient communication and data accuracy. Seeking opportunities to contribute to <b>health-tech</b>,
+        <b>backend</b> or <b>full-stack</b> projects that combine technology and healthcare to improve patient outcomes
+        and workflow efficiency.
+      </p>
+    </section>
+
+    <!-- Work Experience -->
+    <section class="resume-section" aria-labelledby="experience-heading">
+
+      <h2 id="experience-heading">Work Experience</h2>
+
+      <!--Recent job-->
+      <article class="resume-item">
+        <header class="item-header">
+          <h3>Pharmacy Technical Assistant</h3>
+          <p class="item-meta">Westboro Pharmasave — Ottawa, ON • May 2025–Present</p>
+        </header>
+        <ul class="item-list">
+          <li>Managed invoicing, reconciliations, and aging reports for high-volume accounts.</li>
+          <li>Reduced payment cycle time by implementing structured follow-ups and KPI tracking.</li>
+          <li>Collaborated with cross-functional teams to resolve discrepancies and improve accuracy.</li>
+        </ul>
+      </article>
+
+      <!--Previous job-->
+      <article class="resume-item">
+        <header class="item-header">
+          <h3>Pharmacy Technical Assistant</h3>
+          <p class="item-meta">Nutrichem Pharmacy — Ottawa, ON • September 2023–May 2025</p>
+        </header>
+        <ul class="item-list">
+          <li>Utilized Kroll software to process prescriptions and maintain records with high accuracy.</li>
+          <li>Supported a patient-first environment by ensuring clear communication and confidentiality.</li>
+          <li>Streamlined labeling and inventory procedures to reduce patient wait times.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Skills -->
+    <section class="resume-section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <div class="skills-grid">
+        <ul>
+          <li><b>Languages:</b> Java, SQL, HTML, CSS</li>
+          <li><b>Tools:</b> Git/GitHub, Eclipse, VS Code, SSMS, PostgreSQL</li>
+        </ul>
+        <ul>
+          <li><b>Pharmacy & Healthcare:</b> Kroll software, prescription processing, medication labeling, patient confidentiality, inventory management</li>
+          <li><b>Web:</b> Responsive layouts, accessibility (WCAG), form validation</li>
+          <li><b>Soft Skills:</b> Communication, problem-solving, attention to detail, teamwork, time management</li>
+          <li><b>Other:</b> Data accuracy, documentation, customer service, multitasking under pressure</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="resume-section" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+
+      <!--Current Program-->
+      <article class="resume-item">
+        <header class="item-header">
+          <h3>Ontario College Diploma — Computer Programming</h3>
+          <p class="item-meta">Algonquin College — Ottawa, ON • 2025–Present (Expected 2027)</p>
+        </header>
+        <ul class="item-list">
+          <li>Relevant Coursework: Java (CST8116 and CST8284), Databases (CST8215 and CST2355), Web Programming (CST8285) and GNU/Linux (CST8102)</li>
+          <li>Projects: EventSchedule constructor chaining, AdventureWorks SQL analysis, responsive forms</li>
+        </ul>
+      </article>
+
+      <!--Previous Degree-->
+       <article class="resume-item">
+        <header class="item-header">
+          <h3>Bachelor of Science in Pharmacy</h3>
+          <p class="item-meta">Centro Escolar University — Manila, Philippines • 2015–2018</p>
+        </header>
+        <ul class="item-list">
+          <li>Relevant Coursework: Pharmacology, Pharmaceutical Chemistry, Clinical Pharmacy, Dispensing & Compounding</li>
+          <li>Experience: Practiced as a <b>Hospital Pharmacist</b> and <b>Owner of a Community Pharmacy</b> in the Philippines, overseeing daily operations, patient counseling and medication safety </li>
+        </ul>
+      </article>
+
+    </section>
+  </main>
+
+  <!--Footer (same on every page)-->
+  <footer>
+    <p>&copy; 2025 Mehkaela Mayce Dimaano | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

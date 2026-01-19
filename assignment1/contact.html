@@ -1,0 +1,88 @@
+<!--
+    Assignment 1: HTML and CSS
+    Author: Mehkaela Mayce Dimaano
+    Date: October 26 2025
+    Description: Contact form page that may allow visitor to send a message
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--Meta information-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact page for Mehkaela Mayce Dimaano">
+    <meta name="keywords" content="Contact, Computer Programming, Algonquin College">
+    <meta name="author" content="Mehkaela Dimaano">
+
+    <!--Page Title-->
+    <title>Contact — Mehkaela Mayce Dimaano</title>
+
+    <!--External CSS Link-->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <!-- Header with Navigation -->
+  <header>
+      <!--Title for website-->
+      <h1>Mehkaela Mayce Dimaano</h1>
+      <nav>
+          <ul>
+              <!--Navigation Links-->
+              <li><a href="index.html">Home</a></li>
+              <li>|</li>
+              <li><a href="resume.html">Resume</a></li>
+              <li>|</li>
+              <li><a href="projects.html">Projects</a></li>
+              <li>|</li>
+              <li><a class="active" href="contact.html">Contact</a></li>
+          </ul>
+      </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+      <!--Contact Form Section-->
+      <section class="resume-section">
+          <h2>Contact Me</h2>
+          <p>Please fill out the form below.</p>
+
+          <!--The form sends the data to submit_form.php using the POST method-->
+          <form action="submit_form.php" method="post" class="contact-form">
+        
+              <!-- Name -->
+              <!--Required text input for user's full name-->
+              <label for="name">Full Name:</label>
+              <input type="text" id="name" name="name" required placeholder="Enter your name">
+
+              <!-- Email -->
+              <!--Required email input-->
+              <label for="email">Email Address:</label>
+              <input type="email" id="email" name="email" required placeholder="you@example.com">
+
+              <!-- Subject -->
+              <!--Text inout with character length validation-->
+              <label for="subject">Subject:</label>
+              <input type="text" id="subject" name="subject" required minlength="3" maxlength="50" placeholder="Subject (3-50 characters)">
+
+              <!-- Message -->
+              <!--Multi line text area for user's message--> 
+              <label for="message">Message:</label>
+              <textarea id="message" name="message" rows="5" required minlength="10" maxlength="300" placeholder="Write your message (10-300 characters)"></textarea>
+
+              <!-- Submit -->
+              <!--Sends the data of the form when clicked or submitted-->
+              <button type="submit">Submit</button>
+          </form>
+      </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Mehkaela Mayce Dimaano | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
